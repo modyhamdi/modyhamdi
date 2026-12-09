@@ -39,6 +39,10 @@ I'm still learning, so any advice, tips, or help is appreciated.
 
 👉 [Open an issue to share your feedback](https://github.com/modyhamdi/modyhamdi/issues/new)
 
+## 💬 Connect
+
+- Discord: `mohammidhamdi`
+
 ---
 
 *Learning by Building. One Step at a Time.*
